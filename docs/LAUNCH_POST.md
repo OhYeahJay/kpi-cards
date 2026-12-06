@@ -6,8 +6,8 @@ We just open-sourced our KPI cards.
 → Light + dark tokens
 → React 19 + Tailwind v4, MIT
 
-Live demo: https://OhYeahJay.github.io/kpi-cards/
-Repo: https://github.com/OhYeahJay/kpi-cards
+Live demo: https://abstractunit.github.io/kpi-cards/
+Repo: https://github.com/abstractunit/kpi-cards
 
 #react #tailwindcss #opensource #dashboard
 
